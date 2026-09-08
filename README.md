@@ -128,7 +128,7 @@ dotnet build samples/Plugin.Maui.KeyboardManager.Sample/Plugin.Maui.KeyboardMana
 dotnet pack src/Plugin.Maui.KeyboardManager/Plugin.Maui.KeyboardManager.csproj -c Release -o artifacts
 ```
 
-The `.nupkg` is written to `artifacts/Plugin.Maui.KeyboardManager.1.0.0.nupkg`.
+The `.nupkg` is written to `artifacts/Plugin.Maui.KeyboardManager.1.0.4.nupkg`.
 
 ## License
 
