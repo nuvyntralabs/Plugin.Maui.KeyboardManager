@@ -4,7 +4,7 @@ Soft-keyboard control for .NET MAUI: hide, show, dismiss on tap outside, resize 
 
 Repository: https://github.com/nuvyntralabs/Plugin.Maui.KeyboardManager
 NuGet: https://www.nuget.org/packages/Plugin.Maui.KeyboardManager
-Paper: https://niladripadhy.vercel.app/opensource/plugin-maui-keyboard-manager
+Paper: https://nuvyntralabs.github.io/packages/plugin-maui-keyboard-manager/
 Catalog: https://github.com/nuvyntralabs/MauiEssentials
 License: MIT
 
