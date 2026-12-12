@@ -9,7 +9,7 @@ Soft-keyboard control for .NET MAUI on Android and iOS: hide, show on an Entry, 
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.KeyboardManager
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-keyboard-manager/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+)
 
 ## When to consider this repository
 
@@ -30,7 +30,7 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 
 ## Important
 
-- `net10.0` without an OS TFM uses an in-memory keyboard so tests and shared code can run.
+- `net11.0` without an OS TFM uses an in-memory keyboard so tests and shared code can run.
 - Native IME APIs are Android (`InputMethodManager`) and iOS (`UIKeyboard` / first responder).
 - Do not present this plugin as a Windows / Mac Catalyst solution unless this README says otherwise.
 - Heights are device-independent pixels. `SafeAreaInsets` is the system inset; `KeyboardInsets` is the keyboard.
